@@ -1,0 +1,12 @@
+com.bot.cat.assembly.mybatis.interceptor_001.XiaomudingSqlInterceptor
+com.bot.cat.assembly.excel.xmd.config.ExcelConfigProperties
+com.noServerAssembly.as1.config.RabbitMqConfig
+com.noServerAssembly.as1.listen.MessageListen
+com.noServerAssembly.as1.operate.BingOperate
+com.noServerAssembly.as1.operate.QueueOperate
+com.noServerAssembly.as1.send.RetryByRedisRabbitSendService
+
+com.noServerAssembly.as2.config.RabbitConfig
+com.noServerAssembly.as2.aspect.RabbitMonitorAspect
+com.noServerAssembly.as2.server.RabbitSendServer
+com.noServerAssembly.as2.server.strategy.send.impl.RetrySendStrategy
